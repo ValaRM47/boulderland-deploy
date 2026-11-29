@@ -81,7 +81,8 @@
     </div>
   </section>
 
-  <!-- ============ TESTIMONIALS ============ -->
+  <!-- ============ TESTIMONIALS (hidden for now — kept for later; remove the PHP comment wrapper around the section below to show it again) ============ -->
+  <?php /* HIDDEN FOR NOW — testimonials kept for later use
   <section class="block tsts" id="testimonials">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -128,6 +129,7 @@
       </div>
     </div>
   </section>
+  */ ?>
 
   <!-- ============ REGISTRATION MODAL ============ -->
   <div class="blc-modal-overlay" id="blc-modal" aria-hidden="true">
